@@ -7,7 +7,9 @@ lang: es
 
 [中文](./) · [English](en)
 
-Vigente desde: 2026-12-21
+Vigente desde: 2026-12-22
+
+Esta página aplica a las versiones 0.2.x. Para la versión 0.3.0 y posteriores, consulta la [nueva política de privacidad](https://repliglot.sorpresita.com.mx/privacy?lang=es).
 
 ## Qué lee Repliglot
 
@@ -55,4 +57,4 @@ El uso que Repliglot hace de los datos de los usuarios cumple con la Política d
 
 ## Contacto
 
-Si tienes preguntas, [escribe aquí](https://github.com/ch1286122349-star/moyu-privacy/issues). Los comentarios son públicos: no pegues chats ni claves.
+Si tienes preguntas, escribe a [support@sorpresita.com.mx](mailto:support@sorpresita.com.mx?subject=Repliglot). No incluyas tu clave en el correo.

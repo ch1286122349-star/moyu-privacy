@@ -7,7 +7,9 @@ lang: zh-CN
 
 [English](en) · [Español](es)
 
-生效日期：2026-12-21
+生效日期：2026-12-22
+
+本页适用于 0.2.x 版。0.3.0 起的版本请看[新的隐私政策](https://repliglot.sorpresita.com.mx/privacy?lang=hans)。
 
 ## 聊译读取什么
 
@@ -55,4 +57,4 @@ Anthropic 怎样处理这些内容，见它的[商业条款](https://www.anthrop
 
 ## 联系
 
-有问题请在[这里留言](https://github.com/ch1286122349-star/moyu-privacy/issues)。留言是公开的，不要贴聊天内容和密钥。
+有问题请写信到 [support@sorpresita.com.mx](mailto:support@sorpresita.com.mx?subject=Repliglot)。不要在邮件里附上密钥。

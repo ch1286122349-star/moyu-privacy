@@ -7,7 +7,9 @@ lang: en
 
 [中文](./) · [Español](es)
 
-Effective date: 2026-12-21
+Effective date: 2026-12-22
+
+This page applies to versions 0.2.x. For version 0.3.0 and later, see the [new privacy policy](https://repliglot.sorpresita.com.mx/privacy?lang=en).
 
 ## What Repliglot reads
 
@@ -55,4 +57,4 @@ Repliglot's use of user data complies with the Chrome Web Store User Data Policy
 
 ## Contact
 
-For questions, [open an issue here](https://github.com/ch1286122349-star/moyu-privacy/issues). Issues are public, so do not paste chat content or keys.
+For questions, write to [support@sorpresita.com.mx](mailto:support@sorpresita.com.mx?subject=Repliglot). Do not include your key in the email.
